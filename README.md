@@ -1,2 +1,2 @@
-# CSE101-Project--Stadium_tickets_menagement_system
+# CSE115-Project--Stadium_tickets_menagement_system
 Building Stadium_tickets_menagement_system
